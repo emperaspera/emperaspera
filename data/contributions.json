@@ -1,17 +1,17 @@
 {
   "username": "emperaspera",
-  "generated_at": "2026-12-05T15:37:26Z",
+  "generated_at": "2026-12-06T15:39:13Z",
   "range": {
-    "start": "2025-11-30",
-    "end": "2026-12-05"
+    "start": "2025-12-07",
+    "end": "2026-12-06"
   },
-  "total_contributions": 1866,
-  "active_days": 178,
-  "avg_per_active_day": 10.5,
+  "total_contributions": 1867,
+  "active_days": 179,
+  "avg_per_active_day": 10.4,
   "current_streak": {
-    "length": 7,
+    "length": 8,
     "start": "2026-11-28",
-    "end": "2026-12-04"
+    "end": "2026-12-05"
   },
   "longest_streak": {
     "length": 24,
@@ -23,10 +23,6 @@
     "count": 72
   },
   "monthly": [
-    {
-      "month": "2025-11",
-      "total": 0
-    },
     {
       "month": "2025-12",
       "total": 1
@@ -77,45 +73,10 @@
     },
     {
       "month": "2026-12",
-      "total": 53
+      "total": 54
     }
   ],
   "days": [
-    {
-      "date": "2025-11-30",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-01",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-02",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-03",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-04",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-05",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-06",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-07",
       "count": 1,
@@ -1933,6 +1894,11 @@
     },
     {
       "date": "2026-12-05",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-12-06",
       "count": 0,
       "level": 0
     }
